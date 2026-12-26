@@ -1,10 +1,9 @@
-# Ignore everything in results/
+# Ignore everything in results/ except the figures
 results/*
-# ...but keep the figures
 !results/fig_*.png
 !results/fig_*.pdf
 
-# Ignore data and heavy regenerable files everywhere
+# Ignore data, caches, and system files everywhere else
 *.csv
 *.npz
 __pycache__/
