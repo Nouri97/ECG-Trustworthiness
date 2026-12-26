@@ -1,19 +1,13 @@
 # -*- coding: utf-8 -*-
 """
-Article 4 (v2) - Trustworthiness of compact ECG classifiers under dataset shift:
+- Trustworthiness of compact ECG classifiers under dataset shift:
 calibration, label-shift adaptation, selective prediction, conformal prediction,
 subgroup / pathology evaluation, decision-curve and cost-sensitivity analysis.
 
 Inputs : ptbxl_v2_features.csv, cpsc2018_v2_features.csv  (15 morphological features)
 Outputs: results/ (figures, LaTeX tables, macros.tex, results.json, environment.json)
 
-Google Colab:
-    from google.colab import drive; drive.mount('/content/drive')
-    %env DATA_DIR=/content/drive/MyDrive/ecg
-    !pip -q install lightgbm
-    %run article4_pipeline_v2.py
-Env vars: N_BOOT (2000), N_SEEDS (10), N_SPLITS (200), N_SWEEP (20), REFIT=1 to ignore the cache.
-Model predictions are cached in results/cache/ (delete the folder to retrain everything).
+
 """
 # %% 0. Setup --------------------------------------------------------------
 import os, sys, json, platform, warnings
