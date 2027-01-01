@@ -5,6 +5,7 @@ Pipeline: `Ecg_Shift_Trust_Pipeline.py`
 
 !pip -q install -r requirements.txt
 %run Ecg_Shift_Trust_Pipeline.py
+```
 
 ## Full reproduction from the raw data
 Tested analysis environment: Python 3.12.3 and requirements.txt.
